@@ -14,7 +14,7 @@ public class NumberPyramid {
             }
 
             for (int j = i - 1; j >= 1; j--) {
-                System.out.print(j + " 1");
+                System.out.print(j + " ");
             }
 
             System.out.println();
